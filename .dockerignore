@@ -1,0 +1,26 @@
+# Controle de versão (o contêiner não precisa saber do histórico do Git)
+.git/
+.gitignore
+
+# Ambientes Virtuais Locais (o Docker já instala as dependências globalmente no contêiner)
+venv/
+env/
+.venv/
+
+# Caches locais (deixe o Docker gerar os dele, se necessário)
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Arquivos do Docker (não faz sentido o contêiner ter o próprio Dockerfile dentro dele)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# IDEs e Sistema Operacional
+.vscode/
+.idea/
+.DS_Store
+
+# Documentação (opcional, mas poupa espaço na imagem)
+README.md
